@@ -1,0 +1,644 @@
+{
+  "saija": {
+    "cuisine": "italian",
+    "style": "family",
+    "meal": "breakfast",
+    "last_location": [
+      12.9716,
+      77.5946
+    ],
+    "favorites": [
+      {
+        "id": "Shristi_Sagar_Breakfast_option",
+        "name": "Shristi Sagar",
+        "location": "Breakfast option",
+        "style": ""
+      },
+      {
+        "id": "Ice_Thunder_Breakfast_option",
+        "name": "Ice Thunder",
+        "location": "Breakfast option",
+        "style": ""
+      },
+      {
+        "id": "SodaBottleOpenerWala_Breakfast_option",
+        "name": "SodaBottleOpenerWala",
+        "location": "Breakfast option",
+        "style": ""
+      },
+      {
+        "id": "Toscano_Lunch_option",
+        "name": "Toscano",
+        "location": "Lunch option",
+        "style": ""
+      },
+      {
+        "id": "Le_Bistro_Breakfast_option",
+        "name": "Le Bistro",
+        "location": "Breakfast option",
+        "style": ""
+      }
+    ],
+    "emoji": "\ud83e\uddd8",
+    "description": "You deserve a breezy vibe and a cozy seat.",
+    "mood": "chill",
+    "mood_history": [
+      {
+        "mood": "chill",
+        "timestamp": "2025-09-27 20:14"
+      },
+      {
+        "mood": "comfort",
+        "timestamp": "2025-09-27 20:15"
+      },
+      {
+        "mood": "adventurous",
+        "timestamp": "2025-09-27 20:21"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-09-27 20:52"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-09-28 09:32"
+      },
+      {
+        "mood": "celebration",
+        "timestamp": "2025-10-06 09:34"
+      },
+      {
+        "mood": "comfort",
+        "timestamp": "2025-10-13 10:03"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-10-13 10:03"
+      },
+      {
+        "mood": "celebration",
+        "timestamp": "2025-10-13 10:03"
+      },
+      {
+        "mood": "comfort",
+        "timestamp": "2025-10-13 12:00"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-10-13 15:39"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-10-28 22:21"
+      },
+      {
+        "mood": "celebration",
+        "timestamp": "2025-10-28 22:21"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-10-28 22:23"
+      },
+      {
+        "mood": "comfort",
+        "timestamp": "2025-10-28 22:31"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-10-28 23:37"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-10-28 23:47"
+      },
+      {
+        "mood": "celebration",
+        "timestamp": "2025-10-28 23:47"
+      },
+      {
+        "mood": "celebration",
+        "timestamp": "2025-10-29 00:08"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-10-29 09:15"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-10-29 09:51"
+      },
+      {
+        "mood": "celebration",
+        "timestamp": "2025-10-29 11:27"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-11-03 10:33"
+      },
+      {
+        "mood": "chill",
+        "timestamp": "2025-11-03 11:00"
+      }
+    ],
+    "notifications": [
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-09-28 19:02"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-09-28 19:10"
+      },
+      {
+        "message": "Found 5 new places for chinese lunch!",
+        "timestamp": "2025-09-28 19:11"
+      },
+      {
+        "message": "Found 5 new places for italian lunch!",
+        "timestamp": "2025-09-28 19:11"
+      },
+      {
+        "message": "Found 5 new places for italian lunch!",
+        "timestamp": "2025-09-28 22:40"
+      },
+      {
+        "message": "Found 5 new places for chinese breakfast!",
+        "timestamp": "2025-09-28 22:40"
+      },
+      {
+        "message": "Found 5 new places for italian breakfast!",
+        "timestamp": "2025-09-28 22:40"
+      },
+      {
+        "message": "Found 5 new places for chinese dinner!",
+        "timestamp": "2025-09-28 22:40"
+      },
+      {
+        "message": "Found 5 new places for chinese breakfast!",
+        "timestamp": "2025-09-28 22:40"
+      },
+      {
+        "message": "Found 5 new places for chinese breakfast!",
+        "timestamp": "2025-09-30 19:29"
+      },
+      {
+        "message": "Found 5 new places for chinese breakfast!",
+        "timestamp": "2025-09-30 19:32"
+      },
+      {
+        "message": "Found 5 new places for chinese breakfast!",
+        "timestamp": "2025-09-30 19:34"
+      },
+      {
+        "message": "Found 5 new places for chinese breakfast!",
+        "timestamp": "2025-09-30 19:49"
+      },
+      {
+        "message": "Found 5 new places for thai breakfast!",
+        "timestamp": "2025-09-30 19:49"
+      },
+      {
+        "message": "Found 5 new places for mexican breakfast!",
+        "timestamp": "2025-10-06 08:49"
+      },
+      {
+        "message": "New family spots coming your way!",
+        "timestamp": "2025-10-06 09:34"
+      },
+      {
+        "message": "Found 5 new places for mexican breakfast!",
+        "timestamp": "2025-10-06 09:35"
+      },
+      {
+        "message": "Found 5 new places for thai breakfast!",
+        "timestamp": "2025-10-06 09:35"
+      },
+      {
+        "message": "Found 5 new places for chinese lunch!",
+        "timestamp": "2025-10-06 09:38"
+      },
+      {
+        "message": "Found 5 new places for continental lunch!",
+        "timestamp": "2025-10-06 09:39"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-06 09:41"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-06 09:41"
+      },
+      {
+        "message": "Found 5 new places for chinese lunch!",
+        "timestamp": "2025-10-13 09:51"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-13 09:52"
+      },
+      {
+        "message": "Found 5 new places for thai lunch!",
+        "timestamp": "2025-10-13 09:53"
+      },
+      {
+        "message": "New indoor spots coming your way!",
+        "timestamp": "2025-10-13 10:03"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-10-13 10:03"
+      },
+      {
+        "message": "New family spots coming your way!",
+        "timestamp": "2025-10-13 10:03"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-13 10:03"
+      },
+      {
+        "message": "Found 5 new places for mexican lunch!",
+        "timestamp": "2025-10-13 11:47"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-13 11:52"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-13 11:57"
+      },
+      {
+        "message": "New indoor spots coming your way!",
+        "timestamp": "2025-10-13 12:00"
+      },
+      {
+        "message": "Found 5 new places for chinese lunch!",
+        "timestamp": "2025-10-13 12:27"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-13 15:37"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-13 15:38"
+      },
+      {
+        "message": "Found 5 new places for thai lunch!",
+        "timestamp": "2025-10-13 15:38"
+      },
+      {
+        "message": "Found 5 new places for indian lunch!",
+        "timestamp": "2025-10-13 15:38"
+      },
+      {
+        "message": "Found 5 new places for chinese lunch!",
+        "timestamp": "2025-10-13 15:38"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-10-13 15:39"
+      },
+      {
+        "message": "Found 5 new places for continental lunch!",
+        "timestamp": "2025-10-28 18:00"
+      },
+      {
+        "message": "Found 5 new places for continental lunch!",
+        "timestamp": "2025-10-28 18:16"
+      },
+      {
+        "message": "Found 5 new places for continental lunch!",
+        "timestamp": "2025-10-28 18:18"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 21:15"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 22:05"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 22:11"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 22:11"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-10-28 22:21"
+      },
+      {
+        "message": "New family spots coming your way!",
+        "timestamp": "2025-10-28 22:21"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-10-28 22:23"
+      },
+      {
+        "message": "New indoor spots coming your way!",
+        "timestamp": "2025-10-28 22:31"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 22:49"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 22:52"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:04"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:04"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:04"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:04"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:05"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:11"
+      },
+      {
+        "message": "Added Udupi Sri Krishnarajathadri to your favorites!",
+        "timestamp": "2025-10-28 23:11"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:14"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:14"
+      },
+      {
+        "message": "Added P\u0101ka\u015b\u0101la to your favorites!",
+        "timestamp": "2025-10-28 23:14"
+      },
+      {
+        "message": "Found 5 new places for mexican breakfast!",
+        "timestamp": "2025-10-28 23:14"
+      },
+      {
+        "message": "Added Meghana Biryani to your favorites!",
+        "timestamp": "2025-10-28 23:14"
+      },
+      {
+        "message": "Found 5 new places for thai lunch!",
+        "timestamp": "2025-10-28 23:15"
+      },
+      {
+        "message": "Found 5 new places for thai lunch!",
+        "timestamp": "2025-10-28 23:15"
+      },
+      {
+        "message": "Found 5 new places for italian lunch!",
+        "timestamp": "2025-10-28 23:15"
+      },
+      {
+        "message": "Added Roma Italian Deli to your favorites!",
+        "timestamp": "2025-10-28 23:16"
+      },
+      {
+        "message": "Found 5 new places for continental breakfast!",
+        "timestamp": "2025-10-28 23:16"
+      },
+      {
+        "message": "Found 5 new places for chinese lunch!",
+        "timestamp": "2025-10-28 23:16"
+      },
+      {
+        "message": "Found 5 new places for continental dinner!",
+        "timestamp": "2025-10-28 23:17"
+      },
+      {
+        "message": "Found 5 new places for continental dinner!",
+        "timestamp": "2025-10-28 23:17"
+      },
+      {
+        "message": "Found 5 new places for mexican dinner!",
+        "timestamp": "2025-10-28 23:17"
+      },
+      {
+        "message": "Found 5 new places for mexican dinner!",
+        "timestamp": "2025-10-28 23:20"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:20"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:20"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:21"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:22"
+      },
+      {
+        "message": "Found 5 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:22"
+      },
+      {
+        "message": "Found 5 new places for italian lunch!",
+        "timestamp": "2025-10-28 23:22"
+      },
+      {
+        "message": "Found 10 new places for italian lunch!",
+        "timestamp": "2025-10-28 23:26"
+      },
+      {
+        "message": "Found 10 new places for mexican dinner!",
+        "timestamp": "2025-10-28 23:27"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-10-28 23:37"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:47"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-10-28 23:47"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-28 23:47"
+      },
+      {
+        "message": "New family spots coming your way!",
+        "timestamp": "2025-10-28 23:47"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-29 00:03"
+      },
+      {
+        "message": "Added Karavali Lunch Home to your favorites!",
+        "timestamp": "2025-10-29 00:03"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-29 00:08"
+      },
+      {
+        "message": "New family spots coming your way!",
+        "timestamp": "2025-10-29 00:08"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-29 09:14"
+      },
+      {
+        "message": "Added Shristi Sagar to your favorites!",
+        "timestamp": "2025-10-29 09:14"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-29 09:14"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-10-29 09:15"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-29 09:18"
+      },
+      {
+        "message": "Found 10 new places for chinese breakfast!",
+        "timestamp": "2025-10-29 09:48"
+      },
+      {
+        "message": "Added Ice Thunder to your favorites!",
+        "timestamp": "2025-10-29 09:49"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-29 09:49"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-10-29 09:51"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-29 11:12"
+      },
+      {
+        "message": "Found 10 new places for chinese breakfast!",
+        "timestamp": "2025-10-29 11:16"
+      },
+      {
+        "message": "Found 10 new places for mexican breakfast!",
+        "timestamp": "2025-10-29 11:17"
+      },
+      {
+        "message": "New family spots coming your way!",
+        "timestamp": "2025-10-29 11:27"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-10-29 11:35"
+      },
+      {
+        "message": "Found 10 new places for chinese lunch!",
+        "timestamp": "2025-10-29 12:30"
+      },
+      {
+        "message": "Found 10 new places for chinese lunch!",
+        "timestamp": "2025-10-29 12:32"
+      },
+      {
+        "message": "Found 10 new places for mexican breakfast!",
+        "timestamp": "2025-10-29 12:32"
+      },
+      {
+        "message": "Added Chinita to your favorites!",
+        "timestamp": "2025-10-29 12:32"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-11-03 10:33"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-11-03 10:33"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-11-03 10:50"
+      },
+      {
+        "message": "Added SodaBottleOpenerWala to your favorites!",
+        "timestamp": "2025-11-03 10:50"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-11-03 10:50"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-11-03 11:00"
+      },
+      {
+        "message": "New outdoor spots coming your way!",
+        "timestamp": "2025-11-03 11:00"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-11-03 11:00"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-11-03 11:01"
+      },
+      {
+        "message": "Found 10 new places for italian lunch!",
+        "timestamp": "2025-11-03 11:01"
+      },
+      {
+        "message": "Added Toscano to your favorites!",
+        "timestamp": "2025-11-03 11:01"
+      },
+      {
+        "message": "Found 10 new places for indian breakfast!",
+        "timestamp": "2025-11-03 11:01"
+      },
+      {
+        "message": "Found 10 new places for italian breakfast!",
+        "timestamp": "2025-11-03 11:01"
+      },
+      {
+        "message": "Added Le Bistro to your favorites!",
+        "timestamp": "2025-11-03 11:01"
+      }
+    ],
+    "weekend_style": "family",
+    "weekend_activity": "photography"
+  }
+}

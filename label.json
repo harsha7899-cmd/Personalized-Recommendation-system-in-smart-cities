@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Airforce Park",
+    "type": "park",
+    "lat": 13.0601,
+    "lon": 77.5164,
+    "style": ["outdoor", "peaceful", "family"],
+    "activity": ["relaxing", "walking"]
+  },
+  {
+    "name": "Gubbi Veerana Nataka",
+    "type": "theatre",
+    "lat": 12.9766767,
+    "lon": 77.5766838,
+    "style": ["indoor", "cultural"],
+    "activity": ["festive"]
+  },
+  {
+    "name": "Lalbagh Glasshouse",
+    "type": "attraction",
+    "lat": 12.9498004,
+    "lon": 77.5865608,
+    "style": ["outdoor", "peaceful", "cultural"],
+    "activity": ["walking"]
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "type": "cafe",
+    "lat": 12.9754961,
+    "lon": 77.6412437,
+    "style": ["indoor", "peaceful"],
+    "activity": ["relaxing"]
+  },
+  {
+    "name": "Old Madras Baking Company",
+    "type": "cafe",
+    "lat": 12.9697383,
+    "lon": 77.6003775,
+    "style": ["indoor", "family"],
+    "activity": ["relaxing", "festive"]
+  }
+]
